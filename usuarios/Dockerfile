@@ -1,4 +1,4 @@
-FROM python:3.12-slim
+FROM python:3.15-slim
 
 # Não roda como root dentro do contêiner. /dados é onde fica o banco deste serviço (volume).
 RUN useradd --create-home --uid 10001 servico && mkdir /dados && chown servico /dados
