@@ -161,7 +161,7 @@ services:
   # ---- Fila de eventos ----
   redis:
     <<: *servico
-    image: redis:7-alpine
+    image: redis:8-alpine
     user: redis
     command: ["redis-server", "--appendonly", "yes"]
     volumes:
